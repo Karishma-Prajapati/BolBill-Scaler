@@ -1,0 +1,4 @@
+[
+  { "name": "Sharma", "firstName": "Rajesh", "lastName": "Sharma", "email": "sb-vs2vn53758913@personal.example.com","aliases": ["sharma", "शर्मा"] },
+  { "name": "Smith", "firstName": "John", "lastName": "Smith", "email": "sb-vs2vn53758913@personal.example.com","aliases": ["smith", "स्मिथ"] }
+]
